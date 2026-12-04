@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Plants - GreenRoots</title>
+<link rel="icon" type="image/png" href="Favicon.jpeg">
+    <style>
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background-color: #F5F1E6;
+            color: #183D2B;
+        }
+
+        header {
+            background-color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #183D2B;
+            margin: 12px;
+            font-size: 15px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .intro {
+            text-align: center;
+            margin: 15px 20px 30px;
+        }
+
+        .section-heading {
+            text-align: center;
+            color: #183D2B;
+            margin-top: 40px;
+            font-size: 26px;
+            border-bottom: 2px solid #A8BDA0;
+            padding-bottom: 10px;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 18%;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h2 {
+            color: #52785B;
+            font-size: 21px;
+        }
+
+        .card p {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .card a {
+            display: inline-block;
+            background-color: #52785B;
+            color: white;
+            padding: 9px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .card a:hover {
+            background-color: #183D2B;
+        }
+
+        footer {
+            background-color: #183D2B;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer h3 {
+            margin: 5px;
+        }
+
+        footer p {
+            margin: 8px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .card {
+                width: 85%;
+            }
+        }
+        .card{
+            transition: transform 0.3s ease;
+        }
+        .card:hover{
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>GREEN ROOTS</h2>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="seeds.html">SEEDS</a>
+            <a href="plants.html">PLANTS</a>
+            <a href="guides.html">GUIDES</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <!-- Main Heading -->
+    <h1>Explore Beautiful Plants</h1>
+
+    <p class="intro">
+        Discover different plants and learn how to care for them.
+    </p>
+
+    <!-- Indoor Plants -->
+    <h2 class="section-heading">Indoor Plants</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://i.pinimg.com/1200x/54/4b/ce/544bce840b5d3256dc6f26166eb8074f.jpg">
+            <h2>Money Plant</h2>
+            <p>
+                A popular indoor plant that can grow in water or soil.
+            </p>
+            <a href="money.html">Learn More</a>
+        </div>
+
+        <!--Snake Plant-->
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/87/c5/bb/87c5bb887804ba39f4a91e57f373c9e7.jpg">
+            <h2>Snake Plant</h2>
+            <p>
+                An easy-to-care-for plant that grows well indoors.
+            </p>
+            <a href="snake.html">Learn More</a>
+        </div>
+
+        <!-- Peace Lily --> 
+        <div class="card">
+            <img src="https://i.pinimg.com/236x/32/52/7b/32527b3f8ef16849bee5714071e0b971.jpg" alt="Peace Lily">
+            <h2>Peace Lily</h2>
+            <p>
+                A beautiful indoor plant with green leaves and elegant white flowers.
+            </p>
+            <a href="peacelily.html">Learn More</a>
+        </div>
+
+        <!--Fiddle leaf fig-->
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/e2/a0/0c/e2a00c23639c1635a961e3c3d96f7fb4.jpg" alt="Fiddle Leaf Fig">
+            <h2>Fiddle Leaf Fig</h2>
+            <p>A beautiful indoor plant with large, glossy, violin-shaped leaves.</p>
+            <a href="fiddle.html">Learn More</a>
+        </div>
+
+        <!--Birds of paradise-->
+        <div class="card">
+            <img src="https://i.pinimg.com/1200x/32/9b/01/329b017ac6511471d55e42b50579cdd8.jpg" alt="Bird of Paradise">
+            <h2>Bird of Paradise</h2>
+            <p>A beautiful tropical plant with large green leaves and colourful flowers.</p>
+        <a href="paradise.html">Learn More</a>
+        </div>
+
+        <!--Aglaonema-->
+        <div class="card">
+            <img src="https://i.pinimg.com/236x/19/7f/b7/197fb79e57e538b086c5cd214782eed1.jpg" alt="Aglaonema">
+            <h2>Aglaonema</h2>
+            <p>A beautiful indoor plant with colourful leaves and an attractive appearance.</p>
+            <a href="aglaonema.html">Learn More</a>
+        </div>
+
+        <!--Chinese Money plant-->
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/7e/e4/6b/7ee46b6da099eecafa2bcb52ecacc17b.jpg" alt="Chinese Money Plant">
+            <h2>Chinese Money Plant</h2>
+            <p>A lovely indoor plant with round, coin-shaped green leaves.</p>
+            <a href="chinese.html">Learn More</a>
+        </div>
+        
+        <!--Monstera Deliciosa-->
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/6a/4d/40/6a4d4097401dea7d8feb14adda0721f8.jpg" alt="Monstera Deliciosa">
+            <h2>Monstera Deliciosa</h2>
+            <p>A beautiful tropical indoor plant with large, naturally split green leaves.</p>
+            <a href="monstera.html">Learn More</a>
+        </div>
+
+
+    </div>
+
+        <!-- Succulent Plants -->
+        <h2 class="section-heading">Succulent Plants</h2>
+
+        <div class="container">
+
+        <!--Aleo vera-->
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/67/5e/3d/675e3d03e9ae133c859be85f5ac4bd0d.jpg">
+            <h2>Aloe Vera</h2>
+            <p>
+                A green succulent plant that needs little watering.
+            </p>
+            <a href="aloevera.html">Learn More</a>
+        </div>
+
+        <!--Jade plant-->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411">
+            <h2>Jade Plant</h2>
+            <p>
+                A small succulent with thick green leaves.
+            </p>
+            <a href="jade.html">Learn More</a>
+        </div>
+
+        <!--String of pearls-->
+        <div class="card">
+            <img src="https://i.pinimg.com/1200x/b6/42/b4/b642b4ff9cd5705f7ade7f1335fb88ad.jpg" alt="String of Pearls">
+            <h2>String of Pearls</h2>
+            <p>A unique hanging succulent with beautiful round, pearl-like green leaves.</p>
+            <a href="pearls.html">Learn More</a>
+        </div>
+
+        <!--Echeveria-->
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/3f/a8/86/3fa886bc4531fc7b283452dfbb36e623.jpg" alt="Echeveria">
+            <h2>Echeveria</h2>
+            <p>A beautiful succulent with attractive rosette-shaped leaves in different colours.</p>
+            <a href="echeveria.html">Learn More</a>
+        </div>
+
+        <!--Zebra Howorthia-->
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/12/21/2f/12212f049f8a53b2fd4c57d5d17cf834.jpg" alt="Zebra Haworthia">
+            <h2>Zebra Haworthia</h2>
+            <p>A compact succulent with dark green pointed leaves decorated with beautiful white stripes.</p>
+            <a href="zebra.html">Learn More</a>
+        </div>
+
+
+    </div>
+   
+
+    <!-- Footer -->
+    <footer>
+        <h3>GREEN ROOTS</h3>
+        <p>Grow Green, Live Green</p>
+        <p>© 2026 Green Roots. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
