@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Red Rose - GreenRoots</title>
+    <link rel="icon" type="image/png" href="Favicon.jpeg">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background-color: #f5f3ee;
+            color: #183d2b;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 35px;
+            letter-spacing: 3px;
+        }
+
+        nav {
+            text-align: center;
+            padding: 15px;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #183d2b;
+            margin: 15px;
+            font-size: 14px;
+        }
+
+        .product {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            padding: 60px 20px;
+            flex-wrap: wrap;
+        }
+
+        .product img {
+            width: 400px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px #ccc;
+        }
+
+        .info {
+            max-width: 400px;
+        }
+
+        .info h2 {
+            font-size: 32px;
+        }
+
+        .info p {
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .price {
+            font-size: 22px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .cart {
+            background-color: #183d2b;
+            color: white;
+            border: none;
+            padding: 13px 28px;
+            cursor: pointer;
+            font-family: Georgia, serif;
+            font-size: 15px;
+        }
+
+        .cart:hover {
+            background-color: #315b40;
+        }
+
+        .back {
+            text-align: center;
+            margin: 20px;
+        }
+
+        .back a {
+            color: #183d2b;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #183d2b;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 600px) {
+            .product img {
+                width: 100%;
+                height: auto;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GREEN ROOTS</h1>
+    <p>Grow Green, Live Green</p>
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="seeds.html">SEEDS</a>
+    <a href="plants.html">PLANTS</a>
+    <a href="guides.html">GUIDES</a>
+    <a href="about.html">ABOUT</a>
+    <a href="contact.html">CONTACT</a>
+</nav>
+
+<section class="product">
+
+    <img src="https://i.pinimg.com/736x/05/0a/79/050a79ff68c9c03d7adc591b8f922c83.jpg" alt="Red Rose">
+
+    <div class="info">
+        <h2>Red Rose</h2>
+
+        <p>
+            Red Rose is one of the most beautiful and popular flowers.
+            It is known for its deep red petals, lovely fragrance and
+            timeless beauty. Red roses symbolize love, passion and
+            admiration. They are perfect for gardens and special occasions.
+        </p>
+
+        <p class="price">Price: ₹60</p>
+
+        <p><b>Sunlight:</b> 6-8 hours of direct sunlight</p>
+
+        <p><b>Water:</b> Regular watering, keeping soil moist</p>
+
+        <p><b>Growing Time:</b> 6-8 weeks for initial growth</p>
+
+        <p><b>Care:</b> Use well-drained soil and remove dry leaves regularly.</p>
+
+        <button class="cart" onclick="alert('Red Rose added to your cart!')">
+            ADD TO CART
+        </button>
+    </div>
+
+</section>
+
+<div class="back">
+    <a href="rose.html">← Back to Rose Varieties</a>
+</div>
+
+<footer>
+    <p>© 2026 Green Roots | Grow Green, Live Green</p>
+</footer>
+
+</body>
+</html>
