@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GreenRoots - Home</title>
+<link rel="icon" type="image/png" href="Favicon.jpeg">
+    <style>
+
+        /* Basic styling */
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background-color: #F5F1E6;
+        }
+
+        /* Header */
+        header {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #183D2B;
+            font-size: 32px;
+            letter-spacing: 3px;
+            margin: 5px;
+        }
+
+        /* Navigation bar */
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #183D2B;
+            margin: 12px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #7A9B76;
+        }
+
+        /* Main banner */
+        .banner {
+            height: 420px;
+
+            background-image:
+            linear-gradient(rgba(0,0,0,0.35),
+            rgba(0,0,0,0.35)),
+            url("https://images.unsplash.com/photo-1490750967868-88aa4486c946");
+
+            background-size: cover;
+            background-position: center;
+
+            color: white;
+            text-align: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .banner h2 {
+            font-size: 45px;
+            letter-spacing: 3px;
+        }
+
+        .banner p {
+            font-size: 17px;
+        }
+
+        .banner button {
+            background-color: #183D2B;
+            color: white;
+            border: 1px solid white;
+            padding: 12px 25px;
+            cursor: pointer;
+        }
+
+        .banner button:hover {
+            background-color: #52785B;
+        }
+
+        /* Welcome section */
+        .welcome {
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .welcome h2 {
+            color: #183D2B;
+            font-size: 30px;
+        }
+
+        .welcome p {
+            color: #405744;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        /* Featured section */
+        .featured {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .featured h2 {
+            color: #183D2B;
+            font-size: 30px;
+        }
+
+        .featured p {
+            color: #405744;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #183D2B;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile screen */
+        @media screen and (max-width: 600px) {
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .banner h2 {
+                font-size: 30px;
+            }
+
+            .banner p {
+                font-size: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header section -->
+    <header>
+
+        <h1>GREEN ROOTS</h1>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="seeds.html">SEEDS</a>
+            <a href="plants.html">PLANTS</a>
+            <a href="guides.html">GUIDES</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Main banner section -->
+    <section class="banner">
+
+        <h2>GROW SOMETHING BEAUTIFUL</h2>
+
+        <p>
+            Discover the beauty of plants
+            and the magic of seeds.
+        </p>
+
+        <button onclick="location.href='seeds.html'">
+            EXPLORE OUR SEEDS
+        </button>
+
+    </section>
+
+
+    <!-- Welcome section -->
+    <section class="welcome">
+
+        <h2>Welcome to Green Roots</h2>
+
+        <p>
+            Green Roots is a place where you can explore
+            different seeds, discover beautiful plants
+            and learn how to grow your own garden.
+
+            Start your gardening journey with us!
+        </p>
+
+    </section>
+
+
+    <!-- Featured section -->
+    <section class="featured">
+
+        <h2>Discover the World of Plants</h2>
+
+        <p>
+            From colourful flowers to fresh vegetables,
+            find everything you need to start growing.
+        </p>
+
+    </section>
+
+
+    <!-- Footer section -->
+    <footer>
+
+        <p>© 2026 Green Roots</p>
+
+        <p>Discover. Plant. Grow.</p>
+
+    </footer>
+
+</body>
+</html>
