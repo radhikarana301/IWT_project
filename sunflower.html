@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sunflower Seeds - GreenRoots</title>
+<link rel="icon" type="image/png" href="Favicon.jpeg">
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background-color: #F5F1E6;
+        }
+
+        header {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #183D2B;
+            letter-spacing: 3px;
+        }
+
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #183D2B;
+            margin: 12px;
+        }
+
+        /* Seed details */
+        .details {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 50px 20px;
+            flex-wrap: wrap;
+        }
+
+        .details img {
+            width: 350px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .info {
+            max-width: 400px;
+        }
+
+        .info h2 {
+            color: #183D2B;
+            font-size: 35px;
+        }
+
+        .info p {
+            color: #405744;
+            line-height: 1.7;
+        }
+
+        .info button {
+            background-color: #183D2B;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .info button:hover {
+            background-color: #52785B;
+        }
+
+        footer {
+            background-color: #183D2B;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .sunflower-animation {
+        width: 380px;
+        height: 390px;
+        margin: auto;
+        position: relative;
+        overflow: hidden;
+        border-radius: 10px;
+        flex-shrink: 0;
+        }
+
+        .sunflower-animation img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        animation: slideshow 15s infinite;
+        }
+
+        .sunflower-animation img:nth-child(1) {
+        animation-delay: 0s;
+        }
+
+        .sunflower-animation img:nth-child(2) {
+        animation-delay: -12s;
+        }
+
+        .sunflower-animation img:nth-child(3) {
+        animation-delay: -9s;
+        }
+
+        .sunflower-animation img:nth-child(4) {
+        animation-delay: -6s;
+        }
+
+        .sunflower-animation img:nth-child(5) {
+        animation-delay: -3s;
+        }
+        .sunflower-animation img:nth-child(6) {
+        animation-delay: -3s;
+        }
+
+        @keyframes slideshow {
+        0%, 18% {
+        opacity: 1;
+        }
+        20%, 100% {
+        opacity: 0;
+        }
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <h1>GREEN ROOTS</h1>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="seeds.html">SEEDS</a>
+            <a href="plants.html">PLANTS</a>
+            <a href="guides.html">GUIDES</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Seed information -->
+    <section class="details">
+        <div class="sunflower-animation">
+            <img src="https://i.pinimg.com/736x/1f/29/31/1f293182f6168a04f5c5d5090e83817d.jpg" alt="sunflower">
+            <img src="https://i.pinimg.com/736x/e7/bf/f1/e7bff1d686c3469f5a559b4f4274d0f4.jpg" alt="sunflower">
+            <img src="sunflower3.png" alt="sunflower">
+            <img src="sunflower1.png" alt="sunflower">
+            <img src="sunflower2.png" alt="sunflower">
+            <img src="https://i.pinimg.com/736x/6c/f6/50/6cf650c2db3c9eed794699a5957fdb7d.jpg" alt="sunflower">
+
+        </div>
+        
+
+        <div class="info">
+
+            <h2>Sunflower Seeds</h2>
+
+            <p>
+                Sunflowers are beautiful flowering plants
+                known for their bright yellow petals.
+                They add colour and beauty to gardens.
+            </p>
+
+            <p><b>Price: ₹50</b></p>
+
+            <p><b>Sunlight:</b> Full sunlight</p>
+
+            <p><b>Water:</b> Regular watering</p>
+
+            <p><b>Growing time:</b> Around 70-100 days</p>
+
+            <button onclick="alert('Added to cart!')">
+                ADD TO CART
+            </button>
+
+            <p>
+                <a href="seeds.html">← Back to Seeds</a>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 Green Roots</p>
+
+        <p>Discover. Plant. Grow.</p>
+
+    </footer>
+
+</body>
+</html>
