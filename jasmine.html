@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jasmine - GreenRoots</title>
+<link rel="icon" type="image/png" href="Favicon.jpeg">
+    <style>
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background-color: #F5F1E6;
+            color: #183D2B;
+        }
+
+        header {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #183D2B;
+            margin: 15px;
+        }
+
+        .details {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 50px 20px;
+            flex-wrap: wrap;
+        }
+
+        .details img {
+            width: 350px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .info {
+            max-width: 450px;
+        }
+
+        .info h1 {
+            color: #52785B;
+        }
+
+        .info p {
+            line-height: 1.7;
+        }
+
+        button {
+            background-color: #52785B;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #183D2B;
+        }
+
+        footer {
+            background-color: #183D2B;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .jasmine-animation {
+            width: 380px;
+            height: 390px;
+            margin: auto;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
+
+        .jasmine-animation img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        animation: slideshow 15s infinite;
+        }
+
+        .jasmine-animation img:nth-child(1) {
+        animation-delay: 0s;
+        }
+
+        .jasmine-animation img:nth-child(2) {
+        animation-delay: -12s;
+        }
+
+        .jasmine-animation img:nth-child(3) {
+        animation-delay: -9s;
+        }
+
+        .jasmine-animation img:nth-child(4) {
+        animation-delay: -6s;
+        }
+
+        .jasmine-animation img:nth-child(5) {
+        animation-delay: -3s;
+        }
+
+        @keyframes slideshow {
+        0%, 18% {
+        opacity: 1;
+        }   
+        20%, 100% {
+        opacity: 0;
+        }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>GREEN ROOTS</h2>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="seeds.html">SEEDS</a>
+            <a href="plants.html">PLANTS</a>
+            <a href="guides.html">GUIDES</a>
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <div class="details">
+        
+        <div class="jasmine-animation">
+              <img src="jasmine1.png" alt="sunflower">
+            <img src="jasmine2.png" alt="sunflower">
+            <img src="jasmine3.png" alt="sunflower">
+            <img src="https://i.pinimg.com/736x/97/cf/29/97cf29ee4573440777deb7a74e752859.jpg" alt="sunflower">
+            <img src="https://i.pinimg.com/736x/e8/49/6f/e8496fdf576e5d60eb826178ccdb8d1a.jpg" alt="sunflower">
+        </div>
+
+        <div class="info">
+            <h1>Jasmine Seeds</h1>
+
+            <p>
+                Jasmine is a beautiful and fragrant flowering plant.
+                Its small white flowers are known for their sweet
+                fragrance. Jasmine is commonly grown in gardens
+                and pots.
+            </p>
+
+            <h3>Price: ₹45</h3>
+
+            <p><b>Sunlight:</b> 4-6 hours of sunlight</p>
+
+            <p><b>Water:</b> Water when the topsoil feels dry</p>
+
+            <p><b>Growing Time:</b> Depends on the variety and growing conditions</p>
+
+            <button onclick="alert('Added to cart!')">
+                Add to Cart
+            </button>
+
+            <br><br>
+
+            <a href="seeds.html">← Back to Seeds</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Green Roots | Grow Green, Live Green</p>
+    </footer>
+
+</body>
+</html>
